@@ -32,4 +32,14 @@
 
 ![B622047C-3724-4BA6-A7C4-24B1E1B98B1F_1_105_c](https://github.com/user-attachments/assets/2e3563de-3a0d-482c-a89d-ecadf6faa797)
 
+### That was fun.
+
+### And I hope your birthday will be even more fun and that you'll have real food and cake and friends to share them with
+
+### All my love,
+
+### Mommom
+
+### xoxoxoxoxoxoxo
+
  
