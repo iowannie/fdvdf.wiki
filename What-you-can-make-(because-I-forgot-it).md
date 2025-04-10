@@ -8,9 +8,14 @@
 
 ### (And some food coloring, so you could try making different colors of "lava".)
 
+---
+
+
 ### The good part is that your Mommy has all those things in her kitchen.
 
 ### And maybe she'll share them with you.
+
+---
 
 ### I was very interested to see what difference adding sugar made, and maybe you will enjoy it, too.
 
