@@ -2,7 +2,7 @@
 
 ### I have so many wonderful pictures and videos of you that I wanted to show you.
 
-### But it looks like the wiki won't work.  Humph!
+### But it looks like the wiki won't work with so many pictures.  Humph!
 
 ### So I'll send them to you some other way, some other time.
 
