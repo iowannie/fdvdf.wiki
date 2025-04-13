@@ -2,7 +2,7 @@
 
 ![26CC6EA6-373A-4C1F-BD66-0EE18B810E09_1_105_c](https://github.com/user-attachments/assets/0769948e-71f7-4a6d-9520-1a78eda7f4a2)
 
-### Well, I discovered this winter that if you add sugar to the baking soda, the "lava" is very different.
+### Well, I discovered that if you add sugar to the baking soda, the "lava" is pretty different.
 
 ### So I meant to send you some vinegar and some baking soda and some sugar.  
 
@@ -19,9 +19,9 @@
 
 ### I was very interested to see what difference adding sugar made, and maybe you will enjoy it, too.
 
-### I think that difference is why we eat something sweet after a big dinner.
+### I think that difference is why we eat something sweet after a big dinner.  
 
-### Our bodies make acid (sort of like vinegar) to digest our food, but it can also make us uncomfortable.  
+### Our bodies make acid (sort of like vinegar) to digest our food, but it can also make our stomachs hurt.  
 
 ### And I think maybe the sugar in dessert helps us feel a little better.
 
